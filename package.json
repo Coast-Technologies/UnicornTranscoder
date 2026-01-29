@@ -22,13 +22,13 @@
     "grunt-run": "0.8.1",
     "grunt-zip": "0.18.2",
     "http-proxy": "1.18.1",
-    "lzma-native": "6.0.0",
+    "lzma-native": "8.0.6",
     "mkdirp": "^1.0.3",
     "redis": "3.1.1",
     "request": "2.88.0",
     "request-promise-native": "1.0.8",
     "rmfr": "2.0.0",
-    "tar": "6.1.9",
+    "tar": "7.5.7",
     "uuid": "3.4.0",
     "xml2js": "0.4.23"
   }
